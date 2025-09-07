@@ -1,0 +1,5 @@
+
+seed: 42
+dataset: cifar10
+model: resnet18
+calibration: temperature
